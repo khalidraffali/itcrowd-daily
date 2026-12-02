@@ -1,0 +1,17 @@
+[
+  {
+    "quote": "Replace this with your favourite line",
+    "character": "Roy",
+    "episode": "S1E1"
+  },
+  {
+    "quote": "Add one entry per quote, keep them short so they fit the Sticky",
+    "character": "Moss",
+    "episode": "S1E2"
+  },
+  {
+    "quote": "character and episode are optional, quote is required",
+    "character": "Jen",
+    "episode": ""
+  }
+]
